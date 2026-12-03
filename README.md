@@ -1,4 +1,6 @@
-![Linux System Maintenance](Linux Maintenance Automation Pipeline.png)
+<p align="center">
+  <img src="Linux%20Maintenance%20Automation%20Pipeline.png" alt="Linux System Maintenance Automation" width="100%">
+</p>
 
 # 🐧 Linux System Maintenance Automation
 
