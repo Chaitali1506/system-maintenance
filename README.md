@@ -1,4 +1,4 @@
-![Linux System Maintenance](system-maintenance-banner.png)
+![Linux System Maintenance](Linux Maintenance Automation Pipeline.png)
 
 # 🐧 Linux System Maintenance Automation
 
